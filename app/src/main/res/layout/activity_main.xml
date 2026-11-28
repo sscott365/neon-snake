@@ -9,6 +9,7 @@
         android:id="@+id/homeScreen"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
+        android:layout_marginBottom="64dp"
         android:gravity="center"
         android:orientation="vertical"
         android:padding="24dp">
@@ -60,6 +61,7 @@
         android:id="@+id/gameScreen"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
+        android:layout_marginBottom="64dp"
         android:orientation="vertical"
         android:padding="12dp"
         android:visibility="gone">
@@ -119,6 +121,7 @@
         android:id="@+id/leaderboardScreen"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
+        android:layout_marginBottom="64dp"
         android:orientation="vertical"
         android:padding="24dp"
         android:visibility="gone">
@@ -177,6 +180,7 @@
         android:id="@+id/settingsScreen"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
+        android:layout_marginBottom="64dp"
         android:orientation="vertical"
         android:padding="24dp"
         android:visibility="gone">
@@ -285,3 +289,4 @@
         app:adSize="BANNER"
         app:adUnitId="ca-app-pub-7730685857088910/7464725220" />
 </FrameLayout>
+ e11db0b (Update Neon Snake app)
